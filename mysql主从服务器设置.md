@@ -4,7 +4,7 @@ Navicat for MySQL  下载安装这个 然后破解
 services.msc 
 sc delete mysql3307 删除服务 需要服务是停止的才行
 ------------------------------------------------------------
-【**主数据库操作**】
+【**主数据库my.ini配置**】
 需要新建my.ini 这是主数据库服务配置
 [mysqld]
 port=3307
@@ -13,6 +13,7 @@ server-id=110
 basedir="d:/dev/mysql3307"
 datadir="d:/dev/mysql3307/data"
 sql-mode="STRICT_ALL_TABLES,ERROR_FOR_DIVISION_BY_ZERO,NO_ZERO_DATE,NO_ZERO_IN_DATE,NO_AUTO_CREATE_USER"
+------------------------------------------------------------
 D:\dev\mysql3307\bin\mysqld -install MySQL3307 --defaults-file="D:\dev\mysql3307\my.ini"
 mysqld --initialize-insecure --user=mysql
 路径 需要在指定主服务器数据库bin 路径中 生成 data文件夹
@@ -26,7 +27,7 @@ show master status;
 根据这俩个字段的值值配置从服务器的指令数值
 mysql-bin.000003     4079
 ------------------------------------------------------------
-【**从数据库操作**】
+【**从数据库my.ini配置**】
 [mysqld]
 basedir = "d:/dev/mysql3308"
 datadir = "d:/dev/mysql3308/data"
@@ -36,6 +37,7 @@ server-id=111
 log_slave_updates=1
 read_only=1
 sql-mode="STRICT_ALL_TABLES,ERROR_FOR_DIVISION_BY_ZERO,NO_ZERO_DATE,NO_ZERO_IN_DATE,NO_AUTO_CREATE_USER"
+------------------------------------------------------------
 D:\dev\mysql3308\bin\mysqld -install MySQL3308 --defaults-file="D:\dev\mysql3308\my.ini"
 mysqld --initialize-insecure --user=mysql
 路径 需要在指定从服务器数据库bin 路径中 生成 data文件夹
