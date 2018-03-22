@@ -1,4 +1,4 @@
-首先下载mysql-5.7.20-winx64.zip压缩包 然后解压<br/>
+首先下载mysql-5.7.20-winx64.zip压缩包 然后解压\n
 我解压到自己指定的目录！
 Navicat for MySQL  下载安装这个 然后破解
 services.msc 
